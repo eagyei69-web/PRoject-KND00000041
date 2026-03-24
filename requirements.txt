@@ -1,0 +1,10 @@
+# Polymarket bot
+py-clob-client>=0.17.0
+web3>=6.0.0
+
+# Kalshi bot
+cryptography>=41.0.0
+
+# Shared
+requests>=2.31.0
+python-dotenv>=1.0.0

@@ -1,0 +1,24 @@
+2026-03-23 15:13:33 | INFO     | 🔵 Running in DRY RUN mode (no real trades)
+2026-03-23 15:13:33 | INFO     | 📡 Scan-only mode: skipping authentication
+2026-03-23 15:13:33 | INFO     | ⚙️  Settings: scan every 300s | max bet $10.0 | min edge 5%
+2026-03-23 15:13:33 | INFO     | 
+──────────────────────────────────────────────────
+2026-03-23 15:13:33 | INFO     | 🔄 Starting scan cycle at 15:13:33
+2026-03-23 15:13:33 | INFO     | 💰 Balance: $100.00 USDC
+2026-03-23 15:13:33 | ERROR    | Error fetching markets: HTTPSConnectionPool(host='gamma-api.polymarket.com', port=443): Max retries exceeded with url: /markets?active=true&closed=false&limit=200&order=volume24hr&ascending=false (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+2026-03-23 15:13:33 | INFO     | ✅ 0 markets passed filters (from 0)
+2026-03-23 15:13:33 | WARNING  | ⚠️  No markets found. Waiting for next cycle...
+2026-03-23 15:13:33 | INFO     | ✅ Single cycle complete. Exiting.
+2026-03-23 17:00:44 | INFO     | 🔵 DRY RUN mode | Max bet: $10.0 | Min edge: 5% | Scan every: 300s
+2026-03-23 17:00:44 | INFO     | 
+───────────────────────────────────────────────────────
+2026-03-23 17:00:44 | INFO     | 🔄 Scan at 17:00:44
+2026-03-23 17:00:44 | INFO     | 💰 Balance: $100.00 USDC
+2026-03-23 17:00:44 | ERROR    | Failed to fetch baseball data: HTTPSConnectionPool(host='site.api.espn.com', port=443): Max retries exceeded with url: /apis/site/v2/sports/baseball/mlb/scoreboard (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+2026-03-23 17:00:44 | ERROR    | Failed to fetch basketball data: HTTPSConnectionPool(host='site.api.espn.com', port=443): Max retries exceeded with url: /apis/site/v2/sports/basketball/nba/scoreboard (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+2026-03-23 17:00:44 | ERROR    | Failed to fetch football data: HTTPSConnectionPool(host='site.api.espn.com', port=443): Max retries exceeded with url: /apis/site/v2/sports/football/nfl/scoreboard (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+2026-03-23 17:00:44 | ERROR    | Failed to fetch soccer data: HTTPSConnectionPool(host='site.api.espn.com', port=443): Max retries exceeded with url: /apis/site/v2/sports/soccer/usa.1/scoreboard (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+2026-03-23 17:00:44 | ERROR    | Failed to fetch hockey data: HTTPSConnectionPool(host='site.api.espn.com', port=443): Max retries exceeded with url: /apis/site/v2/sports/hockey/nhl/scoreboard (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+2026-03-23 17:00:44 | INFO     | 🏟  0 active games:
+2026-03-23 17:00:44 | INFO     | No live games — waiting for next scan.
+2026-03-23 17:00:44 | INFO     | ✅ Done.
